@@ -11,7 +11,7 @@
 ## Lo que construyo
 
 <p align="center">
-  <a href="https://www.lebbo.es"><img src="assets/card-lebbo-ad-v2.webp" width="400" alt="LEBBO: bookings, payments and access permits for adventure tourism in Galicia"></a>
+  <a href="https://www.lebbo.es"><img src="assets/card-lebbo-ad-v3.webp" width="400" alt="LEBBO: bookings, payments and access permits for adventure tourism in Galicia"></a>
   <img src="assets/card-pacman.webp" width="400" alt="Pacman Bot">
 </p>
 <p align="center">
