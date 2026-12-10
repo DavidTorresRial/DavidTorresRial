@@ -11,7 +11,7 @@
 ## Lo que construyo
 
 <p align="center">
-  <a href="https://www.lebbo.es"><img src="assets/card-lebbo.webp" width="400" alt="LEBBO"></a>
+  <a href="https://www.lebbo.es"><img src="assets/card-lebbo-ad.webp" width="400" alt="LEBBO"></a>
   <img src="assets/card-pacman.webp" width="400" alt="Pacman Bot">
 </p>
 <p align="center">
