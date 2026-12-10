@@ -15,7 +15,7 @@
   <a href="https://github.com/DavidTorresRial/code-hunter"><img src="assets/card-codehunter-v2.webp" width="400" alt="Code Hunter: real-time gift-code detection across 20 live streams with a custom GPU OCR engine"></a>
 </p>
 <p align="center">
-  <img src="assets/card-pacman.webp" width="400" alt="Pacman Bot">
+  <a href="https://github.com/DavidTorresRial/pacman-bot"><img src="assets/card-pacmanbot.webp" width="400" alt="PacmanBot: Android bot that reads the screen with real-time computer vision and plays by itself"></a>
   <img src="assets/card-aim.webp" width="400" alt="Aim Tracker">
 </p>
 <p align="center">
