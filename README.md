@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://www.lebbo.es"><img src="assets/card-lebbo-ad-v4.webp" width="400" alt="LEBBO: bookings, payments and access permits for adventure tourism in Galicia"></a>
-  <a href="https://github.com/DavidTorresRial/code-hunter"><img src="assets/card-codehunter.webp" width="400" alt="Code Hunter: real-time gift-code detection across 20 live streams with a custom GPU OCR engine"></a>
+  <a href="https://github.com/DavidTorresRial/code-hunter"><img src="assets/card-codehunter-v2.webp" width="400" alt="Code Hunter: real-time gift-code detection across 20 live streams with a custom GPU OCR engine"></a>
 </p>
 <p align="center">
   <img src="assets/card-pacman.webp" width="400" alt="Pacman Bot">
