@@ -11,11 +11,14 @@
 ## Lo que construyo
 
 <p align="center">
-  <a href="https://www.lebbo.es"><img src="assets/card-lebbo-ad-v3.webp" width="400" alt="LEBBO: bookings, payments and access permits for adventure tourism in Galicia"></a>
-  <img src="assets/card-pacman.webp" width="400" alt="Pacman Bot">
+  <a href="https://www.lebbo.es"><img src="assets/card-lebbo-ad-v4.webp" width="400" alt="LEBBO: bookings, payments and access permits for adventure tourism in Galicia"></a>
+  <a href="https://github.com/DavidTorresRial/code-hunter"><img src="assets/card-codehunter.webp" width="400" alt="Code Hunter: real-time gift-code detection across 20 live streams with a custom GPU OCR engine"></a>
 </p>
 <p align="center">
+  <img src="assets/card-pacman.webp" width="400" alt="Pacman Bot">
   <img src="assets/card-aim.webp" width="400" alt="Aim Tracker">
+</p>
+<p align="center">
   <img src="assets/card-firmware.webp" width="400" alt="Firmware USB">
 </p>
 
